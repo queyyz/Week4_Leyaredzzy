@@ -33,7 +33,7 @@ async function fetchTasks() {
         const response = await fetch('/api/tasks');
         if (!response.ok) throw new Error('Failed to fetch tasks');
         const data = await response.json();
-        allTasks = data.tasks;
+        allTasks = data.data;
         renderTasks();
     } catch (error) {
         console.error('Error fetching tasks:', error);
